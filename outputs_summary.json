@@ -1,0 +1,186 @@
+{
+  "task": "Task 4: Retail - Market Basket Analysis (Apriori)",
+  "total_transactions": 9500,
+  "unique_items": 33,
+  "avg_basket_size": 3.45,
+  "frequent_itemsets_count": 212,
+  "strong_rules_count": 62,
+  "top_rules": [
+    {
+      "antecedents": [
+        "butter",
+        "domestic eggs"
+      ],
+      "consequents": [
+        "brown bread"
+      ],
+      "support": 0.0178,
+      "confidence": 0.8086,
+      "lift": 8.8398
+    },
+    {
+      "antecedents": [
+        "brown bread",
+        "butter"
+      ],
+      "consequents": [
+        "domestic eggs"
+      ],
+      "support": 0.0178,
+      "confidence": 0.593,
+      "lift": 7.0241
+    },
+    {
+      "antecedents": [
+        "sugar"
+      ],
+      "consequents": [
+        "coffee",
+        "whole milk"
+      ],
+      "support": 0.0175,
+      "confidence": 0.2785,
+      "lift": 6.4067
+    },
+    {
+      "antecedents": [
+        "coffee",
+        "whole milk"
+      ],
+      "consequents": [
+        "sugar"
+      ],
+      "support": 0.0175,
+      "confidence": 0.4019,
+      "lift": 6.4067
+    },
+    {
+      "antecedents": [
+        "sugar",
+        "whole milk"
+      ],
+      "consequents": [
+        "coffee"
+      ],
+      "support": 0.0175,
+      "confidence": 0.6171,
+      "lift": 6.27
+    },
+    {
+      "antecedents": [
+        "brown bread",
+        "domestic eggs"
+      ],
+      "consequents": [
+        "butter"
+      ],
+      "support": 0.0178,
+      "confidence": 0.6213,
+      "lift": 6.2067
+    },
+    {
+      "antecedents": [
+        "whipped/sour cream",
+        "yogurt"
+      ],
+      "consequents": [
+        "curd"
+      ],
+      "support": 0.0139,
+      "confidence": 0.4244,
+      "lift": 6.1372
+    },
+    {
+      "antecedents": [
+        "curd",
+        "yogurt"
+      ],
+      "consequents": [
+        "whipped/sour cream"
+      ],
+      "support": 0.0139,
+      "confidence": 0.6027,
+      "lift": 5.9771
+    },
+    {
+      "antecedents": [
+        "other vegetables",
+        "pip fruit"
+      ],
+      "consequents": [
+        "citrus fruit"
+      ],
+      "support": 0.0154,
+      "confidence": 0.5233,
+      "lift": 4.6116
+    },
+    {
+      "antecedents": [
+        "white bread"
+      ],
+      "consequents": [
+        "butter"
+      ],
+      "support": 0.0368,
+      "confidence": 0.437,
+      "lift": 4.3649
+    }
+  ],
+  "sample_recommendations": {
+    "white bread": [
+      {
+        "recommended_item": "butter",
+        "based_on": [
+          "white bread"
+        ],
+        "confidence": 0.437,
+        "lift": 4.3649,
+        "support": 0.0368
+      }
+    ],
+    "coffee + sugar": [
+      {
+        "recommended_item": "whole milk",
+        "based_on": [
+          "sugar"
+        ],
+        "confidence": 0.2785,
+        "lift": 6.4067,
+        "support": 0.0175
+      },
+      {
+        "recommended_item": "pastry",
+        "based_on": [
+          "coffee"
+        ],
+        "confidence": 0.2781,
+        "lift": 2.344,
+        "support": 0.0274
+      }
+    ],
+    "root vegetables + other vegetables": [
+      {
+        "recommended_item": "whole milk",
+        "based_on": [
+          "other vegetables",
+          "root vegetables"
+        ],
+        "confidence": 0.5554,
+        "lift": 1.7458,
+        "support": 0.0327
+      }
+    ],
+    "rolls/buns + sausage": [
+      {
+        "recommended_item": "soda",
+        "based_on": [
+          "rolls/buns",
+          "sausage"
+        ],
+        "confidence": 0.4955,
+        "lift": 2.4972,
+        "support": 0.0232
+      }
+    ]
+  }
+}
